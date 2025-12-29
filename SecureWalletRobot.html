@@ -1,0 +1,180 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Secure Wallet – Official Overview</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --primary: #1e3a8a;
+      --border: #e5e7eb;
+    }
+
+    body.dark {
+      --bg: #0b1220;
+      --card: #020617;
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+      --primary: #60a5fa;
+      --border: #1e293b;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 24px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+
+    header h1 {
+      font-size: 28px;
+      margin: 0;
+      font-weight: 600;
+    }
+
+    .toggle {
+      border: 1px solid var(--border);
+      background: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      color: var(--text);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: var(--primary);
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(30, 58, 138, 0.08);
+      color: var(--primary);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      padding-left: 18px;
+    }
+
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <header>
+      <h1>Secure Wallet</h1>
+      <button class="toggle" onclick="toggleMode()">Dark Mode</button>
+    </header>
+
+    <div class="card">
+      <span class="badge">Overview</span>
+      <h3>About Secure Wallet</h3>
+      <p>
+        Secure Wallet is a Telegram-based wallet system designed to provide
+        safe, reliable, and controlled digital transactions. The platform
+        focuses on simplicity, transparency, and system security.
+      </p>
+    </div>
+
+    <div class="grid">
+
+      <div class="card">
+        <span class="badge">Security</span>
+        <h3>System Protection</h3>
+        <ul>
+          <li>Minimal data handling</li>
+          <li>Telegram ID–based identification</li>
+          <li>Restricted internal access</li>
+          <li>Continuous system monitoring</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <span class="badge">Infrastructure</span>
+        <h3>Platform Design</h3>
+        <ul>
+          <li>Telegram-first architecture</li>
+          <li>Controlled wallet environment</li>
+          <li>Secure transaction handling</li>
+          <li>Scalable system structure</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <span class="badge">Transparency</span>
+        <h3>User Trust</h3>
+        <ul>
+          <li>Clear system rules</li>
+          <li>No hidden functionality</li>
+          <li>Predictable wallet behavior</li>
+          <li>User-focused design</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="card" style="margin-top:18px;">
+      <span class="badge">Notice</span>
+      <h3>Important Information</h3>
+      <p>
+        Secure Wallet is an independent Telegram application. It operates
+        within its defined system rules and does not claim affiliation with
+        any bank or government entity.
+      </p>
+    </div>
+
+    <footer>
+      © Secure Wallet • Official Information Page • Telegram Application
+    </footer>
+
+  </div>
+
+  <script>
+    function toggleMode() {
+      document.body.classList.toggle('dark');
+    }
+  </script>
+</body>
+</html>
